@@ -7,18 +7,19 @@ export default {
   theme: {
     extend: {
       colors: {
-        'navy': '#0c2b4d',
-        'navy-dark': '#07182b',
-        'navy-light': '#164375',
-        'gold': '#c5a059',
-        'gold-light': '#e3cd96',
-        'gold-dark': '#9e7a35',
-        'cream': '#fcfaf5',
-        'charcoal': '#1a1a1a',
+        'teal': '#3A5A54',
+        'teal-dark': '#2B4440',
+        'teal-light': '#4E7A72',
+        'blush': '#E8A8A6',
+        'blush-light': '#F5D5D4',
+        'blush-dark': '#C8807D',
+        'cream': '#FAF8F5',
+        'cream-warm': '#F4EDE8',
+        'charcoal': '#1C1C1C',
       },
       fontFamily: {
         'sans': ['Inter', 'sans-serif'],
-        'serif': ['Cormorant Garamond', 'serif'],
+        'serif': ['Playfair Display', 'serif'],
       },
       animation: {
         'float': 'float 6s ease-in-out infinite',

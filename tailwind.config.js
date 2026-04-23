@@ -7,16 +7,14 @@ export default {
   theme: {
     extend: {
       colors: {
-        'cream': '#F9F7F2',
-        'cream-dark': '#F0EDE6',
-        'teal': '#3D5A5A',
-        'teal-dark': '#2C4343',
-        'teal-light': '#4A6B6B',
-        'terracotta': '#C4836A',
-        'terracotta-light': '#D4A08B',
-        'sand': '#D4C5B0',
-        'sage': '#8FA89A',
-        'charcoal': '#2A2A2A',
+        'navy': '#0c2b4d',
+        'navy-dark': '#07182b',
+        'navy-light': '#164375',
+        'gold': '#c5a059',
+        'gold-light': '#e3cd96',
+        'gold-dark': '#9e7a35',
+        'cream': '#fcfaf5',
+        'charcoal': '#1a1a1a',
       },
       fontFamily: {
         'sans': ['Inter', 'sans-serif'],
